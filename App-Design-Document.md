@@ -40,7 +40,7 @@ As a power user, I want to be able to constantly post to my friends and follower
 #### Screens
 * [list the different screens used in the app]
 Log In:
- 
+![](https://github.com/wbrianw/Firegram/blob/master/Screenshots/Screen%20Shot%202016-06-28%20at%2010.01.01%20AM.png)
 Timeline: 
 User Search: 
 #### External services
