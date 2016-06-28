@@ -97,24 +97,38 @@ User Search:
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Design app views/layout (3 day)
+* Look at API references for Firebase and determine data structure (2 day)
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Implement log in screen and connect to Firebase (1 day)
+* Implement posting images to Firebase and fetching them (2 day)
+* Implement liking images (1 day)
+* Implement searching for users (1 day)
 
 #### Week 3
-* [goals for the week]
+* Revise calls to Firebase (1 day)
+* Add filters for photos (2 days)
+* Define UAC (2 days)
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Implement post flags (1 day)
+* Implement post deletion (1 day)
+* Create case specific error handling (2 day)
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Look for memory leaks (1 day)
+* Identify bugs (2 days)
+* Start removing memory leaks (2 days)
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Remove bugs found (2 days)
+* Design app icon (1 day)
+* Create screenshots and app description (1 day)
+* Publish to App Store (1 day)
+
 
 [Back to top ^](#)
