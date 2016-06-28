@@ -48,20 +48,45 @@ Timeline:
 
 User Search: 
 
+![](https://github.com/wbrianw/Firegram/blob/master/Screenshots/Screen%20Shot%202016-06-28%20at%2010.02.09%20AM.png)
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Firebase
+* Bond
+* DateTools
+* ConvenienceKit
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * FriendSearchTableViewCell
+  * PostHeaderViewCell
+  * PostTableViewCell
 * View Controllers
-  * [list all view controllers you will need]
+  * PhotoViewController
+  * SignInView Controller
+  * TimelineViewController
+  * FriendSearchViewController
 * Other Classes
-  * [list any other classes you will need]
+  * Constants
+  * FirebaseHelper
+  * ErrorHandling
+  * PhotoTakingHelper
+  * Post
+  * User
 
 #### Data models
-* [list all Parse data models your app will need]
+* User
+  * Following
+  * Username
+* Likes
+  * PostId
+    * Users
+* Posts
+  * User
+    * PostId
+      * Date
+      * Path (to firebase storage)
+      * Username
 
 [Back to top ^](#)
 
