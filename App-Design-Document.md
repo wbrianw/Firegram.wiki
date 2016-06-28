@@ -28,6 +28,9 @@ The main target of Firegram are teenagers who constantly use their mobile device
 #### Experience
 As a normal user, I want to be able to open Firegram and quickly see everything my friends are up to and if something significant is happening I will post a photo.
 
+As a power user, I want to be able to constantly post to my friends and followers as quick and get as many likes as possible.
+
+**Similar apps:** Instagram, Flickr, Tubmlr, Twitter
 [Back to top ^](#)
 
 ---
@@ -36,7 +39,10 @@ As a normal user, I want to be able to open Firegram and quickly see everything 
 
 #### Screens
 * [list the different screens used in the app]
-
+Log In:
+ 
+Timeline: 
+User Search: 
 #### External services
 * [list which APIs or external services will your app use?]
 
